@@ -1,0 +1,9 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- outer frame copied from original to keep exact style -->
+  <!-- replace inner <g id="logo"> with actual logo shape -->
+  <rect x="1" y="1" width="22" height="22" rx="3" ry="3" fill="none" stroke="#EEEEEE" stroke-width="2"/>
+  <g id="logo" transform="translate(4,3)" fill="#EEEEEE">
+    <path d="M6.5 0C4.29 0 2.5 1.79 2.5 4V6H0v3h2.5V18h4.5V9h3l0.5-3H7V4.5C7 3.67 7.67 3 8.5 3H10V0H6.5z"/>
+  </g>
+
+</svg>

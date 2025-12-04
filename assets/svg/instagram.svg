@@ -1,0 +1,11 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- outer frame copied from original to keep exact style -->
+  <!-- replace inner <g id="logo"> with actual logo shape -->
+  <rect x="1" y="1" width="22" height="22" rx="3" ry="3" fill="none" stroke="#EEEEEE" stroke-width="2"/>
+  <g id="logo" transform="translate(3,2)" fill="#EEEEEE">
+    <rect x="2" y="1.5" width="14" height="14" rx="4" ry="4" stroke="#EEEEEE" stroke-width="1.6" fill="none"/>
+    <circle cx="9" cy="9" r="3.6" stroke="#EEEEEE" stroke-width="1.6" fill="none"/>
+    <circle cx="13.2" cy="4.2" r="0.9" fill="#EEEEEE" />
+  </g>
+
+</svg>
